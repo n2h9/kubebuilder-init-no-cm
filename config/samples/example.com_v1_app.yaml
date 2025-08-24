@@ -1,0 +1,9 @@
+apiVersion: example.com.my.domain/v1
+kind: App
+metadata:
+  labels:
+    app.kubernetes.io/name: kubebuilder-init-no-cm
+    app.kubernetes.io/managed-by: kustomize
+  name: app-sample
+spec:
+  # TODO(user): Add fields here

@@ -1,0 +1,7 @@
+apiVersion: v2
+name: kubebuilder-init-no-cm
+description: A Helm chart to distribute the project kubebuilder-init-no-cm
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+icon: "https://example.com/icon.png"
